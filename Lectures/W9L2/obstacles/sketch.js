@@ -45,8 +45,11 @@ function setup() {
 function draw() {
     background(255);
     fill(0);
-    for (let obstacle of obstacles) {
-        rect(obstacle.x, obstacle.y, obstacle.width, obstacle.height);
+    // for (let obstacle of obstacles) {
+    //     rect(obstacle.x, obstacle.y, obstacle.width, obstacle.height);
+    // }
+    for (let i = 0; i < obstacles.length; i++) {
+        rect(obstacles[i].x, obstacles[i].y, obstacles[i].width, obstacles[i].height);
     }
     fill(0, 255, 0);
     square(player.x, player.y, player.size);
